@@ -1,0 +1,29 @@
+{
+  "name": "spidergwen-city",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Playable 3D city portfolio (React + Vite + three.js). First draft: movement, orbit/free camera, collision, one interactive portfolio tower.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "test": "node --test tests/*.test.mjs",
+    "optimize:glb": "python3 scripts/optimize_glb.py Untitled.glb public/models/city.glb --max 1024",
+    "verify:glb": "python3 tests/verify_glb.py Untitled.glb public/models/city.glb",
+    "convert:character": "python3 scripts/maya_to_glb.py spiderGwen_project/scenes/spiderGwen.ma spiderGwen_project/sourceimages public/models/spidergwen.glb",
+    "preview:character": "python3 tests/preview_glb.py public/models/spidergwen.glb character-preview.png back"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
+}

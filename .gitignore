@@ -1,0 +1,8 @@
+node_modules
+dist
+Untitled.*
+spiderGwen_project*
+.tools/
+.claude/
+.DS_Store
+*.log

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1344 768" width="1344" height="768">
+  <!-- alpha mask for gwen-hero.jpg: keeps Gwen, drops the image's own foggy (teal / pink) background -->
+  <defs><filter id="soft" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="5"/></filter></defs>
+  <path filter="url(#soft)" fill="#000" d="M672,14 C552,18 484,144 468,300 L458,494 C426,534 346,550 318,612 L300,800 L1036,800 L1018,612 C990,550 912,534 884,494 L872,300 C856,144 792,18 672,14 Z"/>
+</svg>
